@@ -1,0 +1,26 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+
+# Exclude image inputs and generated exports from accidental commits
+*.png
+*.jpg
+*.jpeg
+*.webp
