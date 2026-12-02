@@ -2,11 +2,7 @@
 
 Formato inspirado em Keep a Changelog.
 
-## v0.1.0-alpha.1 — em preparação
-
-Ainda não lançada; sem data definida.
-
-## Não publicado
+## v0.1.0-alpha.1 — 2026-12-02
 
 ### Adicionado
 

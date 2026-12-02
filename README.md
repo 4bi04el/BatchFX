@@ -4,7 +4,7 @@
 
 Aplicativo desktop local para reduzir operações repetitivas de tratamento de imagens, com transparência real, processamento local e presets reutilizáveis.
 
-**Status:** Alpha funcional · **Versão inicial planejada:** v0.1.0-alpha.1, ainda não lançada · **Licença do código próprio:** [MIT](LICENSE) · **Autor:** [4bi04el](https://github.com/4bi04el) · **Plataforma homologada:** Linux Mint 22.3 x86_64.
+**Status:** Alpha funcional · **Versão inicial:** v0.1.0-alpha.1 · **Licença do código próprio:** [MIT](LICENSE) · **Autor:** [4bi04el](https://github.com/4bi04el) · **Plataforma homologada:** Linux Mint 22.3 x86_64.
 
 A versão atual trabalha com uma imagem de origem por vez e gera variações dela. Processamento de múltiplos arquivos em lote permanece planejado.
 
@@ -54,7 +54,7 @@ python -m pip install -r requirements.txt
 ./iniciar.sh
 ```
 
-O repositório público ainda está em preparação; não há URL de clone ou release pública nesta etapa. Veja [instalação](docs/INSTALLATION.md).
+O código-fonte está disponível no [repositório oficial do BatchFX](https://github.com/4bi04el/BatchFX). Veja [instalação](docs/INSTALLATION.md).
 
 ## Tecnologias
 
@@ -114,7 +114,7 @@ Não há orçamento físico de RAM: uma imagem aceita ainda pode esgotar a memó
 | [Limitações](docs/LIMITATIONS.md) | Restrições e riscos conhecidos |
 | [Contribuições](CONTRIBUTING.md) | Desenvolvimento e testes |
 | [Segurança](SECURITY.md) | Reporte responsável |
-| [Histórico](CHANGELOG.md) | Mudanças ainda não publicadas |
+| [Histórico](CHANGELOG.md) | Histórico de versões |
 | [Roadmap](ROADMAP.md) | Evolução planejada e possibilidades |
 | [Avisos de terceiros](THIRD_PARTY_NOTICES.md) | Dependências, licenças e atribuições |
 | [Licença MIT](LICENSE) | Termos do código próprio de 4bi04el |
